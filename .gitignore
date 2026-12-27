@@ -26,3 +26,6 @@
 **/*.pfx
 **/*.jks
 **/*.keystore
+
+# IDE-specific project files
+.idea/
