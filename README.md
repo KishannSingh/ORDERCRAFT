@@ -107,34 +107,6 @@ Separate from the automated suites, the project owner reports manual testing of 
 
 ## Application Screenshots
 
-The screenshots below show the main OrderCraft modules running with sample/demo records. The account identifier in the top navigation has been replaced with a neutral demo label for portfolio sharing.
+The screenshots below show the main OrderCraft modules running with sample/demo records. Visible account details have been replaced with a neutral demo label for portfolio sharing.
 
-### Dashboard
-
-![OrderCraft dashboard](docs/screenshots/dashboard.webp)
-
-### Workspace
-
-<div align="center">
-  <img src="docs/screenshots/customers.webp" alt="Customer management" width="49%" />
-  <img src="docs/screenshots/products.webp" alt="Product catalog" width="49%" />
-</div>
-
-<div align="center">
-  <img src="docs/screenshots/bom.webp" alt="Bill of Materials" width="49%" />
-</div>
-
-### Operations
-
-<div align="center">
-  <img src="docs/screenshots/sales-orders.webp" alt="Sales order management" width="49%" />
-  <img src="docs/screenshots/purchase-orders.webp" alt="Purchase order management" width="49%" />
-</div>
-
-### Finance
-
-<div align="center">
-  <img src="docs/screenshots/invoices.webp" alt="Invoice management" width="49%" />
-  <img src="docs/screenshots/payments.webp" alt="Payment management" width="49%" />
-</div>
-
+![OrderCraft application overview](docs/screenshots/ordercraft-overview.webp)
