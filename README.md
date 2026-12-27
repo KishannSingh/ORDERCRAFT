@@ -104,9 +104,3 @@ Latest local run for this repository state:
 ## Manual validation
 
 Separate from the automated suites, the project owner reports manual testing of Customer, Product, BOM, Sales Order and Sales Order Item, Purchase Order, Invoice, and Payment flows. Reported scenarios include partial and full payments, overpayment rejection, duplicate-invoice prevention, Purchase Order editing, and payment editing. These are manual checks, not browser automation or CI results.
-
-## Application Screenshots
-
-The screenshots below show the main OrderCraft modules running with sample/demo records. Visible account details have been replaced with a neutral demo label for portfolio sharing.
-
-![OrderCraft application overview](docs/screenshots/ordercraft-overview.webp)
