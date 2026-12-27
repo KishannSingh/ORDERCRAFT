@@ -105,6 +105,36 @@ Latest local run for this repository state:
 
 Separate from the automated suites, the project owner reports manual testing of Customer, Product, BOM, Sales Order and Sales Order Item, Purchase Order, Invoice, and Payment flows. Reported scenarios include partial and full payments, overpayment rejection, duplicate-invoice prevention, Purchase Order editing, and payment editing. These are manual checks, not browser automation or CI results.
 
-## Screenshots
+## Application Screenshots
 
-No project screenshots are currently included. For a portfolio presentation, capture genuine screenshots of the dashboard, a sales order with its items and recalculated total, BOM material requirements, and invoice/payment balance states after running the application with suitable demo data.
+The screenshots below show the main OrderCraft modules running with sample/demo records. The account identifier in the top navigation has been replaced with a neutral demo label for portfolio sharing.
+
+### Dashboard
+
+![OrderCraft dashboard](docs/screenshots/dashboard.webp)
+
+### Workspace
+
+<div align="center">
+  <img src="docs/screenshots/customers.webp" alt="Customer management" width="49%" />
+  <img src="docs/screenshots/products.webp" alt="Product catalog" width="49%" />
+</div>
+
+<div align="center">
+  <img src="docs/screenshots/bom.webp" alt="Bill of Materials" width="49%" />
+</div>
+
+### Operations
+
+<div align="center">
+  <img src="docs/screenshots/sales-orders.webp" alt="Sales order management" width="49%" />
+  <img src="docs/screenshots/purchase-orders.webp" alt="Purchase order management" width="49%" />
+</div>
+
+### Finance
+
+<div align="center">
+  <img src="docs/screenshots/invoices.webp" alt="Invoice management" width="49%" />
+  <img src="docs/screenshots/payments.webp" alt="Payment management" width="49%" />
+</div>
+
